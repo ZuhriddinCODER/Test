@@ -1,0 +1,117 @@
+* {
+    padding: 0 0 px;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.tana {
+    background-color: hsl(0, 0%, 95%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+   
+
+}
+.mashinalar {
+  
+    width: 1000px;
+    height: 650px;
+    display: flex;
+    justify-content: space-between start;
+    font-size: x-large;
+    border-radius: 20px;
+}
+
+.tana .mashinalar .mashina2 img {
+    width: 60px;
+}
+
+.mashinalar .mashina1 {
+    
+    background-color: hsl(31, 77%, 52%);
+    flex-direction: column;
+    border-bottom-left-radius: 25px;
+    border-top-left-radius: 25px;
+}
+
+.mashinalar .mashina1,
+.mashina2,
+.mashina3 {
+    display: flex;
+    flex-direction: column;
+    align-items: self-start;
+    padding: 20px;
+}
+
+.mashinalar .mashina2 {
+    
+    background-color: hsl(184, 100%, 22%);
+    
+}
+
+.mashinalar .mashina3 {
+
+    background-color: hsl(179, 100%, 13%);
+    border-bottom-right-radius: 25px;
+    border-top-right-radius: 25px;
+}
+.mashinalar h1 {
+    color: white;
+    margin-top: 40px;
+    
+  margin-left: 40px;
+}
+.mashinalar p{
+    padding: 40px;
+    margin-top: 40px;
+}
+.opa{
+    background-color:white ;
+    color: hsl(31, 77%, 52%);;
+     margin-top: 55px;
+  font-size: 10px;
+  padding: 13px;
+  border-radius: 25px;
+  margin-left: 40px;
+}
+.aka{
+  background-color: white;  
+  margin-top: 50px;
+  font-size: 10px;
+  padding: 13px;
+
+  margin-left: 40px;
+    color: hsl(184, 100%, 22%);;
+    border-radius: 25px;
+    font-size: 25px;
+}
+.uka{
+    background-color: white;
+    color:hsl(179, 100%, 13%);;
+    border-radius: 25px ;
+     margin-top: 55px;
+     
+    font-size: 10px;
+    padding: 13px;
+    
+  margin-left: 40px;
+}
+.mosh1{
+    margin-top: 20px;
+    
+  margin-left: 40px;
+    
+}
+.mosh2{
+    margin-top: 20px;
+    
+  margin-left: 40px;
+}
+.mosh3{
+    margin-top: 20px;
+    
+  margin-left: 40px;
+}
+
